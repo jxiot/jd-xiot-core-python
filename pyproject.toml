@@ -1,11 +1,32 @@
 [build-system]
-requires = ["setuptools>=61.0"]
+requires = ["setuptools>=77.0.3"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "xiot-core"
+name = "jd-xiot-core"
 version = "0.0.15"
+description = "JD XIoT core library for Python 3.10+"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "gkcity" }]
+keywords = ["xiot", "iot", "jd", "spec", "codec"]
 dependencies = []
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Operating System :: OS Independent",
+]
+
+[project.urls]
+Homepage = "https://github.com/jxiot/jd-xiot-core-python"
+Repository = "https://github.com/jxiot/jd-xiot-core-python"
+Issues = "https://github.com/jxiot/jd-xiot-core-python/issues"
 
 [tool.setuptools]
 package-dir = {"" = "src"}
