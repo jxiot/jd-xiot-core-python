@@ -2,32 +2,46 @@
 
 JD XIoT core library for Python 3.10+.
 
-- PyPI 发行名: `jd-xiot-core`
-- 安装: `pip install jd-xiot-core`
-- 导入名: `import jd_xiot_core`
+- PyPI distribution: [`jd-xiot-core`](https://pypi.org/project/jd-xiot-core/)
+- Install: `pip install jd-xiot-core`
+- Import: `import jd_xiot_core`
 
-## install lib for test
+## Installation
+
+```bash
+pip install jd-xiot-core
+```
+
+## Development
+
+Install the package in editable mode:
+
 ```bash
 pip install -e .
 ```
 
-## run test
+Run the unit tests:
+
 ```bash
 python test.py
 ```
 
-## publish
+## Publishing
 
-发布由 GitHub Actions + PyPI Trusted Publishing 自动完成，无需本地 `twine`：
+Releases are automated with GitHub Actions and PyPI Trusted Publishing — no local `twine` required.
 
-1. 修改 `pyproject.toml` 里的 `version`（例如 `0.0.16`）。
-2. 提交并推送到 `master`，CI 会自动构建并跑测试。
-3. 打与版本号一致的 tag 并推送：
+1. Bump `version` in `pyproject.toml` (e.g. `0.0.17`).
+2. Commit and push to `master`; CI builds the package and runs the tests.
+3. Create and push a tag that matches the version:
    ```bash
-   git tag v0.0.16
-   git push origin v0.0.16
+   git tag v0.0.17
+   git push origin v0.0.17
    ```
 
-推送 tag 会触发 `.github/workflows/release.yml`：校验 tag 与 `pyproject.toml` 版本一致 → 构建 sdist/wheel → 通过 Trusted Publishing 发布到 PyPI。
+Pushing the tag triggers `.github/workflows/release.yml`, which:
 
-CI 配置见 `.github/workflows/ci.yml`（push/PR 构建 + 测试）。
+- verifies the tag matches the `pyproject.toml` version,
+- builds the sdist and wheel,
+- publishes to PyPI via Trusted Publishing.
+
+See `.github/workflows/ci.yml` for the CI configuration (build + tests on push/PR).
